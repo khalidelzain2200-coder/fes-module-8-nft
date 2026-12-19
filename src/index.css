@@ -10,3 +10,60 @@
 @import "./css/styles/style.css";
 @import "./css/colors/scheme-01.css";
 @import "./css/styles/coloring.css";
+
+html,
+body,
+#wrapper {
+  overflow-x: hidden;
+}
+
+.carousel-container {
+  position: relative;
+  padding: 0 4px;
+}
+
+.carousel-slide {
+  padding: 0 8px;
+}
+
+.carousel-arrow {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 1px solid #d9d9d9;
+  background-color: #ffffff;
+  color: #111111;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.carousel-arrow:hover {
+  transform: translateY(-50%) scale(1.06);
+  background-color: #f7f7f7;
+}
+
+.carousel-arrow-prev {
+  left: -8px;
+}
+
+.carousel-arrow-next {
+  right: -8px;
+}
+
+@media (max-width: 767px) {
+  .carousel-arrow-prev {
+    left: 4px;
+  }
+
+  .carousel-arrow-next {
+    right: 4px;
+  }
+}
